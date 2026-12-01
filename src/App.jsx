@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
+import HomePage from './pages/HomePage.jsx'
 
 const PAGE_TITLES = {
   start: 'Aqua Zielony Zakątek',
@@ -22,13 +23,17 @@ function App() {
   return (
     <>
       <Navbar activePage={activePage} onNavigate={setActivePage} />
-      <main className="section-band">
-        <div className="container">
-          <h1 className="section-title">{PAGE_TITLES[activePage]}</h1>
-          <div className="accent-line mb-3"></div>
-          <p>Sekcja w trakcie migracji do komponentów React.</p>
-        </div>
-      </main>
+      {activePage === 'start' ? (
+        <HomePage onNavigate={setActivePage} />
+      ) : (
+        <main className="section-band">
+          <div className="container">
+            <h1 className="section-title">{PAGE_TITLES[activePage]}</h1>
+            <div className="accent-line mb-3"></div>
+            <p>Sekcja w trakcie migracji do komponentów React.</p>
+          </div>
+        </main>
+      )}
       <Footer />
     </>
   )
