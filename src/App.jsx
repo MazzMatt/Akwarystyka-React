@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 import HomePage from './pages/HomePage.jsx'
+import FishPage from './pages/FishPage.jsx'
 
 const PAGE_TITLES = {
   start: 'Aqua Zielony Zakątek',
@@ -20,20 +21,29 @@ function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }, [activePage])
 
+  const renderPage = () => {
+    switch (activePage) {
+      case 'start':
+        return <HomePage onNavigate={setActivePage} />
+      case 'ryby':
+        return <FishPage />
+      default:
+        return (
+          <main className="section-band">
+            <div className="container">
+              <h1 className="section-title">{PAGE_TITLES[activePage]}</h1>
+              <div className="accent-line mb-3"></div>
+              <p>Sekcja w trakcie migracji do komponentów React.</p>
+            </div>
+          </main>
+        )
+    }
+  }
+
   return (
     <>
       <Navbar activePage={activePage} onNavigate={setActivePage} />
-      {activePage === 'start' ? (
-        <HomePage onNavigate={setActivePage} />
-      ) : (
-        <main className="section-band">
-          <div className="container">
-            <h1 className="section-title">{PAGE_TITLES[activePage]}</h1>
-            <div className="accent-line mb-3"></div>
-            <p>Sekcja w trakcie migracji do komponentów React.</p>
-          </div>
-        </main>
-      )}
+      {renderPage()}
       <Footer />
     </>
   )
