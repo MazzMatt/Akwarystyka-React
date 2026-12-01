@@ -1,5 +1,6 @@
 import Hero from '../components/Hero.jsx'
 import HomeGallery from '../components/HomeGallery.jsx'
+import MiniGuide from '../components/MiniGuide.jsx'
 
 const HOME_SLIDES = [
   {
@@ -16,6 +17,33 @@ const HOME_SLIDES = [
     image: 'img/kirys-panda.jpg',
     title: 'Kirys panda',
     latin: 'Corydoras panda',
+  },
+]
+
+const GUIDE_TOPICS = [
+  {
+    key: 'start',
+    label: 'Start',
+    buttonClass: 'btn-outline-primary',
+    heading: 'Start akwarium',
+    content:
+      'Przygotuj filtr, podłoże i rośliny, a ryby wpuść dopiero po dojrzewaniu zbiornika.',
+  },
+  {
+    key: 'woda',
+    label: 'Woda',
+    buttonClass: 'btn-outline-success',
+    heading: 'Parametry wody',
+    content:
+      'Regularnie kontroluj temperaturę, pH oraz azotyny. Stabilność jest ważniejsza niż szybkie korekty.',
+  },
+  {
+    key: 'swiatlo',
+    label: 'Światło',
+    buttonClass: 'btn-outline-warning',
+    heading: 'Światło',
+    content:
+      'Rośliny zwykle lubią 7-9 godzin światła dziennie. Nadmiar światła sprzyja glonom.',
   },
 ]
 
@@ -52,6 +80,8 @@ function HomePage({ onNavigate }) {
           </div>
         </div>
       </section>
+
+      <MiniGuide topics={GUIDE_TOPICS} />
     </main>
   )
 }
