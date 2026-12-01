@@ -3,6 +3,7 @@ import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 import HomePage from './pages/HomePage.jsx'
 import FishPage from './pages/FishPage.jsx'
+import PlantsPage from './pages/PlantsPage.jsx'
 
 const PAGE_TITLES = {
   start: 'Aqua Zielony Zakątek',
@@ -27,6 +28,8 @@ function App() {
         return <HomePage onNavigate={setActivePage} />
       case 'ryby':
         return <FishPage />
+      case 'rosliny':
+        return <PlantsPage />
       default:
         return (
           <main className="section-band">
