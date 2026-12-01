@@ -4,6 +4,7 @@ import Footer from './components/Footer.jsx'
 import HomePage from './pages/HomePage.jsx'
 import FishPage from './pages/FishPage.jsx'
 import PlantsPage from './pages/PlantsPage.jsx'
+import AquariumPage from './pages/AquariumPage.jsx'
 
 const PAGE_TITLES = {
   start: 'Aqua Zielony Zakątek',
@@ -30,6 +31,8 @@ function App() {
         return <FishPage />
       case 'rosliny':
         return <PlantsPage />
+      case 'akwarium':
+        return <AquariumPage />
       default:
         return (
           <main className="section-band">
