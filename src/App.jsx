@@ -6,6 +6,7 @@ import FishPage from './pages/FishPage.jsx'
 import PlantsPage from './pages/PlantsPage.jsx'
 import AquariumPage from './pages/AquariumPage.jsx'
 import CalculatorPage from './pages/CalculatorPage.jsx'
+import ContactPage from './pages/ContactPage.jsx'
 
 const PAGE_TITLES = {
   start: 'Aqua Zielony Zakątek',
@@ -26,8 +27,6 @@ function App() {
 
   const renderPage = () => {
     switch (activePage) {
-      case 'start':
-        return <HomePage onNavigate={setActivePage} />
       case 'ryby':
         return <FishPage />
       case 'rosliny':
@@ -36,16 +35,11 @@ function App() {
         return <AquariumPage />
       case 'kalkulator':
         return <CalculatorPage />
+      case 'kontakt':
+        return <ContactPage />
+      case 'start':
       default:
-        return (
-          <main className="section-band">
-            <div className="container">
-              <h1 className="section-title">{PAGE_TITLES[activePage]}</h1>
-              <div className="accent-line mb-3"></div>
-              <p>Sekcja w trakcie migracji do komponentów React.</p>
-            </div>
-          </main>
-        )
+        return <HomePage onNavigate={setActivePage} />
     }
   }
 
