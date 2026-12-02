@@ -1,4 +1,5 @@
 import SetupCarousel from '../components/SetupCarousel.jsx'
+import LocationPanel from '../components/LocationPanel.jsx'
 
 const SETUP_SLIDES = [
   {
@@ -51,6 +52,7 @@ function AquariumPage() {
               </ol>
             </div>
           </section>
+          <LocationPanel />
         </div>
       </div>
     </main>
