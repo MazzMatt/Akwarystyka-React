@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-function Navbar({ activePage, onNavigate }) {
+function Navbar({ activePage, onNavigate, theme = 'light', onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const [dropdownOpen, setDropdownOpen] = useState(false)
   const dropdownRef = useRef(null)
@@ -125,6 +125,16 @@ function Navbar({ activePage, onNavigate }) {
                 >
                   Kontakt
                 </a>
+              </li>
+              <li className="theme-toggle-item d-flex align-items-center">
+                <button
+                  type="button"
+                  className="btn btn-sm theme-toggle-btn"
+                  aria-label="Zmień motyw kolorystyczny"
+                  onClick={onToggleTheme}
+                >
+                  {theme === 'dark' ? '☀ Jasny' : '☾ Ciemny'}
+                </button>
               </li>
             </ul>
           </div>

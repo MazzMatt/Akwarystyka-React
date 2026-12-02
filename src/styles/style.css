@@ -452,3 +452,193 @@ footer {
     min-height: 88vh;
   }
 }
+
+.p-3 {
+  padding: 1rem !important;
+}
+
+.theme-toggle-item {
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 992px) {
+  .theme-toggle-item {
+    margin-top: 0;
+    margin-left: 0.5rem;
+  }
+}
+
+.theme-toggle-btn {
+  border: 1px solid rgba(15, 95, 145, 0.28);
+  background: rgba(43, 154, 214, 0.1);
+  color: var(--nav-blue);
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 0.4rem 0.75rem;
+  white-space: nowrap;
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(43, 154, 214, 0.2);
+}
+
+@media (max-width: 767px) {
+  .btn-group {
+    flex-wrap: wrap;
+  }
+}
+
+[data-theme="dark"] {
+  --ink: #e4f1f6;
+  --deep-blue: #9ad8f0;
+  --nav-blue: #7cc9f2;
+}
+
+[data-theme="dark"] body {
+  background: linear-gradient(180deg, #0b1b24 0%, #102633 48%, #0f2422 82%, #182328 100%);
+  color: var(--ink);
+}
+
+[data-theme="dark"] .navbar {
+  background: #102430;
+  border-color: rgba(124, 201, 242, 0.22);
+  box-shadow: 0 0.8rem 1.8rem rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .navbar-brand {
+  color: #8fd3f7;
+  background: rgba(124, 201, 242, 0.14);
+}
+
+[data-theme="dark"] .navbar-brand span {
+  color: #79d29c;
+}
+
+[data-theme="dark"] .navbar-nav .nav-link {
+  color: #cfe6f2;
+}
+
+[data-theme="dark"] .navbar-nav .nav-link:hover,
+[data-theme="dark"] .navbar-nav .nav-link.active,
+[data-theme="dark"] .navbar-nav .show > .nav-link {
+  color: #ffffff;
+  background: rgba(43, 154, 214, 0.24);
+}
+
+[data-theme="dark"] .navbar-toggler {
+  border-color: rgba(124, 201, 242, 0.35);
+  background: rgba(124, 201, 242, 0.14);
+}
+
+[data-theme="dark"] .navbar-toggler-icon {
+  background:
+    linear-gradient(#e4f1f6, #e4f1f6) center 25% / 100% 2px no-repeat,
+    linear-gradient(#e4f1f6, #e4f1f6) center 50% / 100% 2px no-repeat,
+    linear-gradient(#e4f1f6, #e4f1f6) center 75% / 100% 2px no-repeat;
+}
+
+[data-theme="dark"] .dropdown-menu {
+  background: #122a38;
+  border-color: rgba(124, 201, 242, 0.22);
+}
+
+[data-theme="dark"] .dropdown-item {
+  color: #d6eaf4;
+}
+
+[data-theme="dark"] .dropdown-item:hover,
+[data-theme="dark"] .dropdown-item:focus {
+  color: #ffffff;
+  background: rgba(242, 193, 78, 0.22);
+}
+
+[data-theme="dark"] .theme-toggle-btn {
+  border-color: rgba(242, 193, 78, 0.45);
+  background: rgba(242, 193, 78, 0.14);
+  color: #f6d379;
+}
+
+[data-theme="dark"] .hero::after {
+  background: linear-gradient(0deg, #0b1b24, transparent);
+}
+
+[data-theme="dark"] .section-band {
+  background: rgba(13, 30, 40, 0.78);
+  border-top-color: rgba(124, 201, 242, 0.14);
+}
+
+[data-theme="dark"] main > .section-band:nth-of-type(even) {
+  background: rgba(16, 38, 51, 0.86);
+}
+
+[data-theme="dark"] .section-band.bg-white {
+  background: linear-gradient(90deg, rgba(20, 125, 134, 0.18), rgba(16, 38, 51, 0.94)), #102633 !important;
+}
+
+[data-theme="dark"] .info-card,
+[data-theme="dark"] .result-box,
+[data-theme="dark"] .fish-card,
+[data-theme="dark"] .plant-card,
+[data-theme="dark"] .setup-notes {
+  background: #132c3b !important;
+  color: var(--ink);
+  border-color: rgba(124, 201, 242, 0.18);
+}
+
+[data-theme="dark"] .setup-note p,
+[data-theme="dark"] .text-muted {
+  color: #a9c7d8 !important;
+}
+
+[data-theme="dark"] .setup-label {
+  color: #143642;
+  background: #f2c14e;
+}
+
+[data-theme="dark"] .badge-reef {
+  background: rgba(121, 210, 156, 0.18);
+  color: #9ae5b6;
+  border-color: rgba(121, 210, 156, 0.35);
+}
+
+[data-theme="dark"] .badge-sun {
+  background: rgba(242, 193, 78, 0.22);
+  color: #f8da85;
+  border-color: rgba(242, 193, 78, 0.45);
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select {
+  background: #0d202b;
+  color: #e4f1f6;
+  border-color: rgba(124, 201, 242, 0.3);
+}
+
+[data-theme="dark"] fieldset {
+  border-color: rgba(124, 201, 242, 0.24);
+}
+
+[data-theme="dark"] table.table-aqua {
+  color: #e4f1f6;
+}
+
+[data-theme="dark"] table.table-aqua thead {
+  background: #0b1c26;
+}
+
+[data-theme="dark"] table.table-aqua tbody tr:nth-child(even) {
+  background: rgba(124, 201, 242, 0.08);
+}
+
+[data-theme="dark"] .notatka-ryby {
+  color: #d6eaf4;
+  background: rgba(43, 154, 214, 0.16);
+}
+
+[data-theme="dark"] .error {
+  color: #ff8a9a;
+}
+
+[data-theme="dark"] footer {
+  background: #08151d;
+}

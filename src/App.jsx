@@ -17,13 +17,35 @@ const PAGE_TITLES = {
   kontakt: 'Kontakt | Aqua Zakątek',
 }
 
+function loadInitialTheme() {
+  try {
+    return localStorage.getItem('aquaTheme') === 'dark' ? 'dark' : 'light'
+  } catch {
+    return 'light'
+  }
+}
+
 function App() {
   const [activePage, setActivePage] = useState('start')
+  const [theme, setTheme] = useState(loadInitialTheme)
 
   useEffect(() => {
     document.title = PAGE_TITLES[activePage] || 'Aqua Zielony Zakątek'
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }, [activePage])
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+    try {
+      localStorage.setItem('aquaTheme', theme)
+    } catch {
+      // Ignore storage errors in restricted environments
+    }
+  }, [theme])
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+  }
 
   const renderPage = () => {
     switch (activePage) {
@@ -45,7 +67,12 @@ function App() {
 
   return (
     <>
-      <Navbar activePage={activePage} onNavigate={setActivePage} />
+      <Navbar
+        activePage={activePage}
+        onNavigate={setActivePage}
+        theme={theme}
+        onToggleTheme={toggleTheme}
+      />
       {renderPage()}
       <Footer />
     </>
