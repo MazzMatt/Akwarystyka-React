@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import CalculatorForm from '../components/CalculatorForm.jsx'
+import FishStorageList from '../components/FishStorageList.jsx'
 
 function CalculatorPage() {
   const [result, setResult] = useState(null)
@@ -27,6 +28,7 @@ function CalculatorPage() {
                 </>
               )}
             </div>
+            <FishStorageList />
           </section>
         </div>
       </div>
