@@ -23,29 +23,6 @@ Aplikacja przeprowadza użytkownika przez zakładanie pierwszego zbiornika krok 
 - **GitHub Actions** (CI/CD — automatyczne budowanie i publikacja)
 - **GitHub Pages** (hosting wersji produkcyjnej)
 
-## Uruchomienie projektu lokalnie
-
-1. Sklonuj repozytorium:
-   ```bash
-   git clone https://github.com/MazzMatt/Akwarystyka-React.git
-   cd Akwarystyka-React
-   ```
-
-2. Zainstaluj zależności:
-   ```bash
-   npm install
-   ```
-
-3. Uruchom serwer deweloperski:
-   ```bash
-   npm run dev
-   ```
-
-4. Zbuduj wersję produkcyjną (katalog `dist/`):
-   ```bash
-   npm run build
-   ```
-
 ## Linki
 - **Repozytorium GitHub:** [https://github.com/MazzMatt/Akwarystyka-React](https://github.com/MazzMatt/Akwarystyka-React)
 - **Opublikowana strona (GitHub Pages):** [https://mazzmatt.github.io/Akwarystyka-React/](https://mazzmatt.github.io/Akwarystyka-React/)
